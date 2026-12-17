@@ -1,0 +1,37 @@
+{
+  "note": "Labelled synthetic fixture only. No client data.",
+  "workflows": [
+    {
+      "name": "finance-batch-onboarding",
+      "type": "audience",
+      "mappedTo": "ajo-audience-qualification",
+      "hasTypology": true,
+      "consentHome": "aep-consent",
+      "segmentTiming": "batch",
+      "claimedTiming": "batch",
+      "personalizationFields": [
+        "firstName"
+      ],
+      "mappedFields": [
+        "firstName"
+      ],
+      "inFlight": 0,
+      "feedbackMapped": true
+    }
+  ],
+  "recipients": [
+    {
+      "accId": "ACC-1",
+      "crmId": "CRM-1",
+      "email": "maya@example.com",
+      "optOut": false
+    }
+  ],
+  "profiles": [
+    {
+      "crmId": "CRM-1",
+      "email": "maya@example.com",
+      "consent": "in"
+    }
+  ]
+}
