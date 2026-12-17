@@ -1,0 +1,19 @@
+{
+  "name": "rippling-acc-to-ajo-aep-migration",
+  "version": "1.0.0",
+  "description": "Synthetic expert proof: Campaign Classic v7 to AJO/AEP/CJA migration in the initial days (Jan 2021-Jul 2022 patterns).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Prathist Gowda Ashwath Narayana",
+  "keywords": [
+    "adobe-campaign-classic",
+    "adobe-journey-optimizer",
+    "adobe-experience-platform",
+    "customer-journey-analytics",
+    "migration"
+  ],
+  "scripts": {
+    "start": "python3 -m http.server 4173",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
